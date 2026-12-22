@@ -9,7 +9,7 @@ Adapted from **Z-Anatomy** (<https://www.z-anatomy.com>, <https://github.com/Z-A
 
 - Z-Anatomy is itself based on **BodyParts3D** (© The Database Center for Life Science, CC BY-SA 2.1 Japan / CC BY 4.0).
 - Cranial nerves and skull foramina: University of Dundee, CAHID, CC BY 4.0.
-- The kidneys come from **BodyParts3D** (CC BY 4.0), not from Z-Anatomy. The inner ear and Z-Anatomy's kidneys are left out.
+- The kidneys and the stomach come from **BodyParts3D** (CC BY 4.0), not from Z-Anatomy. The inner ear and Z-Anatomy's kidneys and stomach are left out.
 
 Changes: parts regrouped by layer and body region, simplified, ambient occlusion baked into the
 vertex colors, Arabic names added, meshopt compression. Some parts were left out.
